@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <fieldset style="background-color: beige;">
+
+        <legend>
+            <h1>Login Page</h1>
+        </legend>
+
+        <form action="index.html" method="post">
+
+            <label for="firstname">First Name:</label>
+            <input type="text" id="firstname" name="firstname" placeholder="Enter your first name" minlength="3"
+                maxlength="50" required>
+            <br>
+
+            <label for="lastname">Last Name:</label>
+            <input type="text" id="lastname" name="lastname" placeholder="Enter your full name" required>
+            <br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" placeholder="Enter your age" min="10" max="100"
+                style="width: 150px;" required>
+            <br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+            <br>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" placeholder="Enter your address" rows="5" cols="30"></textarea><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter a password" minlength="8"
+                maxlength="15" required>
+            <br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label><br>
+
+            <input type="radio" id="female" name="gender" value="Female" required>
+            <label for="female">Female</label><br>
+
+            <input type="radio" id="other" name="gender" value="Other" required>
+            <label for="other">Other</label><br>
+
+            <label>Hobbies:</label><br>
+            <input type="checkbox" id="reading" name="hobbies" value="Reading">
+            <label for="reading">Reading</label><br>
+
+            <input type="checkbox" id="sports" name="hobbies" value="Sports">
+            <label for="sports">Sports</label><br>
+
+            <input type="checkbox" id="music" name="hobbies" value="Music">
+            <label for="music">Music</label><br>
+
+            <button type="submit">Login</button>
+
+        </form>
+    </fieldset>
+
+</body>
+
+</html>
